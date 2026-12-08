@@ -1,0 +1,40 @@
+import type { Vehicle } from "../types/vehicle";
+
+export const vehicles: Vehicle[] = [
+    {
+        id: 1,
+        name: "Weekend-ready",
+        category: "Weekend-ready",
+        badge: "GREAT ESCAPE",
+        color: "#334d48",
+        windowColor: "#98b1a9",
+        backgroundColor: "#e7eeea",
+        pricePerDay: 92,
+        seats: 5,
+        transmission: "Automatic",
+    },
+    {
+        id: 2,
+        name: "Easy around town",
+        category: "Easy around town",
+        badge: "CITY FAVORITE",
+        color: "#dd7956",
+        windowColor: "#f0c6a8",
+        backgroundColor: "#f0e9dc",
+        pricePerDay: 68,
+        seats: 4,
+        transmission: "Automatic",
+    },
+    {
+        id: 3,
+        name: "Make it memorable",
+        category: "Make it memorable",
+        badge: "A LITTLE EXTRA",
+        color: "#88958a",
+        windowColor: "#d4ded5",
+        backgroundColor: "#e9e6db",
+        pricePerDay: 145,
+        seats: 4,
+        transmission: "Automatic",
+    },
+];
